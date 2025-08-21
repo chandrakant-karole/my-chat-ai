@@ -1,0 +1,7 @@
+/* Reset default template styles to let App.css control visuals */
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+}
